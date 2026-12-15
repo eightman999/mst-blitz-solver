@@ -1,3 +1,7 @@
+# Parses all integers of each case file at once, builds (weight, u, v)
+# edge tuples while skipping self-loops, sorts them by weight, then runs
+# Kruskal's algorithm with a union-find using path halving and union by
+# rank. Writes the total MST weight, or -1 when the graph is disconnected.
 import os
 
 def solve():
